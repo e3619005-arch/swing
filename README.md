@@ -151,7 +151,7 @@
 
 <p align="center">
   Создано с ❤️ и тросом 🪢<br/>
-  <sub>© 2025 SWING. All rights reserved.</sub>
+  <sub>© 2026 SWING. All rights reserved.</sub>
 </p>
 
 ---
